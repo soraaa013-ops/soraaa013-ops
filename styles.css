@@ -51,6 +51,11 @@ h2 { font: 500 clamp(1.55rem, 2.6vw, 2.25rem)/1.28 var(--serif); letter-spacing:
 .project p { color: var(--muted); font-size: .93rem; margin-top: 7px; }
 .app-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: 0 24px; padding: 0; list-style: none; }
 .app-links a { display: flex; align-items: center; min-height: 48px; border-top: 1px solid var(--line); text-underline-offset: .25em; }
+.project-open { display: block; text-decoration: none; }
+.client-download, .app-links .client-download {
+  display: inline-flex; align-items: center; min-height: 44px; border: 0;
+  color: var(--sea); font-size: .9rem; text-underline-offset: .25em;
+}
 .email { display: inline-flex; gap: 15px; font: 500 clamp(1.2rem, 3vw, 2rem) var(--serif); text-underline-offset: .16em; }
 footer { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; padding-block: 28px; color: var(--muted); font-size: .8rem; }
 @media (min-width: 721px) {
